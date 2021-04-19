@@ -30,7 +30,7 @@ with different mutation rates and evaluate the win rates based on the different 
 # Testing
 ***
 First the neutral has to be determined. The mutations and genes are set to the exact same amount. This means that the win rate should be around 50/50. The results will be put into excel and a graph is being made there. To make the test as accurate as possible I am using 1000 generations. This the result of the neutral test:
- 
+![](https://github.com/BJorrit/SmartBoats/blob/master/Wiki/NeutralTest1.png)
 
 ### Components
 * The system that will be used for testing:
