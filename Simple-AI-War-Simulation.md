@@ -27,8 +27,9 @@ with different mutation rates and evaluate the win rates based on the different 
 
 # Testing
 ***
-A testing package will be used to make testing possible and reliable. 
+First the 0 has to be determined. This should be around a win rate of 50/50, since the 2 teams have the same genes. After this is set, the starting genes will be changed to see who has the best win chances. The simulation will save who won in which generation. This information will be visualized into a graph on Excel.
 
+### Components
 The system that will be used for testing:
 CPU: AMD Ryzen 5 2600X @ 3,60GHz
 GPU: Zotac GeForce GTX 1080Ti AMP Extreme 11GB
