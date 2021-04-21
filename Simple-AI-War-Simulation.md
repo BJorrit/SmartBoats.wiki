@@ -35,11 +35,20 @@ In this figure you can basically see how a FSM works. At first it wanders, then 
 
 # Testing
 ***
-For testing I am using Notepad to save generations and who won. I will also save the amount of the army left for both teams to make it possible to see how dominating the winning team is. These results will be put in Excel and graphs will be made there.
-![](https://github.com/BJorrit/SmartBoats/blob/master/Wiki/NeutralTest1.png)
 
-### Components
-* Lenovo Legion Y540
-* CPU: intel i5 9300H
-* GPU: GeForce RTX 2060
-* RAM: 16GB @ 2666MHz
+## Base Test
+For testing I am using Notepad to save generations and who won. I will also save the amount of the army left for both teams to make it possible to see how dominating the winning team is. These results will be put in Excel and graphs will be made there. For every test I will run 1000 generations.
+
+For the first test, which is used to set a 0-point. The genes were all set to the same at the start. The chance to get a mutation is 35% and the mutation factor is 3.5. These genes will be the base, and will not be changed unless a certain gene needs to be tested. When this is the case, it will be mentioned. The starting genes looked like this: <br/>
+![The starting genes for the first test.](https://github.com/BJorrit/SmartBoats/blob/master/Wiki/NeutralTest2StartingGenes.png) <br/>
+
+After running the simulation there were some interesting results. There are a few genes that are the most different. The follow speed of the last Blue winner is extremely high, it's more than double compared to the last red winner, however the genes of the last red winner has a very high checking radius and an even higher attack range. This means that the range of the last red winner is very long. An interesting thing we see is that accuracy doesn't really change. This are the genes at the end: <br/>
+![The ending genes for the first test.](https://github.com/BJorrit/SmartBoats/blob/master/Wiki/NeutralTest2EndingGenes.png) <br/>
+
+When we look at the graph of who won the most it was indeed close to 50/50, which means that this test works. Now that we tested this, it's time to change the genes to see which gene is indeed the most important to win a war. <br/>
+![The winning rates for the first test.](https://github.com/BJorrit/SmartBoats/blob/master/Wiki/NeutralTest2WinGraph.png) <br/>
+This is the graph which shows how many soldiers were left after every round. To make it more readable, the average of every 10 rounds was picked, otherwise there would be a lot of lines and it would be very challenging to find any conclusions. Based on this it is safe to conclude that it happens in waves. The constantly mutating genes sometimes get good, but can decrease later bit by bit, overall the result is 50/50, which is what we wanted.
+![The counting of remaining soldiers for the first test](https://github.com/BJorrit/SmartBoats/blob/master/Wiki/NeutralTest2SoldiersLeft.png)
+
+## Movement Test
+Now we have to test which way of movement is the best. For the red team, the genes of the speed of the wandering speed were set to 25. For the blue AI the following speed was set to 25. This is also being kept in a graph to see what the mutation does and how it changes over time. Wandering speeds make it easier to find enemies, because you can cover more surface. Following speeds make it easier to follow the enemy once they spot one. The rest of the genes stay the same
