@@ -63,3 +63,15 @@ We see a slight relation between the attack range and the amount of winning, how
 ### Checking Radius
 For the relation between the winning rate and the checking radius it's a little different. We can see that at the beginning it makes a lot of difference. But from generation 100-300 it seems to not really make a difference whether it's high or low. This might be due to the other mutations happening. After generation 300 red is dominating blue until generation 700. After generation 700 it seems to find it's balance and even though red still wins, it's way closer than the earlier generations. <br/>
 ![How the winning rate goes for the radius test vs the checking radius for the radius test](https://github.com/BJorrit/SmartBoats/blob/master/Wiki/RadiusTestRadius.png) <br/>
+
+## Final Test
+For the final test, we need to test which kind of genes make the biggest difference. There are 2 main types of genes. One of them being the movement, and the other one being the range. The blue army got the genes of the speed. The wandering and following speed were set to 25. The rest stayed normal. For the red army, the attack and checking range were set to 25 and the rest stayed normal. I created something that would average both speed genes and range genes. <br/>
+
+### Speed Comparison
+![How the winning rate goes vs the average range for the final test](https://github.com/BJorrit/SmartBoats/blob/master/Wiki/FinalTestRange.png) <br/>
+This gives us a very interesting insight
+
+### Range Comparison
+![How the winning rate goes vs the average speed for the final test](https://github.com/BJorrit/SmartBoats/blob/master/Wiki/FinalTestSpeed.png) <br/>
+
+### Conclusion
