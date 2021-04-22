@@ -43,9 +43,9 @@ For the first test, which is used to set a 0-point. The genes were all set to th
 ![The starting genes for the first test.](https://github.com/BJorrit/SmartBoats/blob/master/Wiki/NeutralTest2StartingGenes.png) <br/>
 
 When we look at the graph of who won the most it was indeed close to 50/50, which means that this test works. Now that we tested this, it's time to change the genes to see which gene is indeed the most important to win a war. <br/>
-![The winning rates for the first test.](https://github.com/BJorrit/SmartBoats/blob/master/Wiki/NeutralTest2WinGraph.png) <br/>
+![The winning rates for the first test.](https://github.com/BJorrit/SmartBoats/blob/master/Wiki/NeutralTestWinGraph.png) <br/>
 This is the graph which shows how many soldiers were left after every round. To make it more readable, the average of every 10 rounds was picked, otherwise there would be a lot of lines and it would be very challenging to find any conclusions. Based on this it is safe to conclude that it happens in waves. The constantly mutating genes sometimes get good, but can decrease later bit by bit, overall the result is 50/50, which is what we wanted.
-![The counting of remaining soldiers for the first test](https://github.com/BJorrit/SmartBoats/blob/master/Wiki/NeutralTest2SoldiersLeft.png)
+![The counting of remaining soldiers for the first test](https://github.com/BJorrit/SmartBoats/blob/master/Wiki/NeutralTestSoldiersLeft.png)
 
 ## Movement Test
 Now we have to test which way of movement is the best. For the red team, the genes of the speed of the wandering speed were set to 25. For the blue AI the following speed was set to 25. This is also being kept in a graph to see what the mutation does and how it changes over time. Wandering speeds make it easier to find enemies, because you can cover more surface. Following speeds make it easier to follow the enemy once they spot one. The rest of the genes stay the same. To see if it really does something there are 3 things we have to track. The wander gene of the red AI, the following gene of the blue AI and how the wins are divided. <br/>
@@ -55,5 +55,11 @@ What we see here that it the wins are equally divided overall, except for genera
 
 ## Range Test
 The next thing that was tested was the importance of the range. There are 2 different ranges, one of them is how far the AI can see. The other one is the range that an AI can shoot. The radius genes of the blue army was changed to 25 instead of 2. For the red AI the range gene was changed to 25 instead of 2. 
-![How the winning goes for the radius test](https://github.com/BJorrit/SmartBoats/blob/master/Wiki/RadiusTestSoldiersLeft.png) <br/>
-![How the genes go for the radius test](https://github.com/BJorrit/SmartBoats/blob/master/Wiki/RadiusTestGenes.png) <br/>
+
+### Attack Range
+We see a slight relation between the attack range and the amount of winning, however this is not always the case. From generation 200-750 we see that the lines of the soldiers left vs the attack range follow each other. This means that after some generations this becomes relevant. <br/>
+![How the winning rate goes for the radius test vs the attack range for the radius test](https://github.com/BJorrit/SmartBoats/blob/master/Wiki/RadiusTestRange.png) <br/>
+
+### Checking Radius
+For the relation between the winning rate and the checking radius it's a little different. We can see that at the beginning it makes a lot of difference. But from generation 100-300 it seems to not really make a difference whether it's high or low. This might be due to the other mutations happening. After generation 300 red is dominating blue until generation 700. After generation 700 it seems to find it's balance and even though red still wins, it's way closer than the earlier generations. <br/>
+![How the winning rate goes for the radius test vs the checking radius for the radius test](https://github.com/BJorrit/SmartBoats/blob/master/Wiki/RadiusTestRadius.png) <br/>
